@@ -86,10 +86,11 @@ for a mirror. It downloads `unsloth/Qwen3.5-0.8B-GGUF` →
 `bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517`) with resume support.
 You can point to an existing file with `MODEL=/path/to.gguf scripts/start-llama.sh dgpu`.
 
-> Live static demo of the reader: **https://zisisnotzis.github.io/semanticZoom/**.
-> The demo runs over HTTPS and cannot reach your local `http://127.0.0.1` inference server
-> from the browser, so it demonstrates the reader/UI and sample files only; run locally
-> with Option A/B for semantic zoom.
+> Live demo: **https://zisisnotzis.github.io/semanticZoom/** — runs the real built app in
+> the browser; open a local file to read immediately. Semantic zoom on the HTTPS demo works
+> only if your browser allows the page to call `http://127.0.0.1` (loopback) and your local
+> `llama-server` is running; if the connection dot stays red (mixed-content/CORS), use
+> Option A or B locally.
 
 ## Controls
 

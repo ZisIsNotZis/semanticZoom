@@ -192,8 +192,10 @@ paragraphs are intentionally not rewritten to avoid fragmenting protected code/l
 
 ## 6. Repository state
 
-* Public repository: https://github.com/ZisIsNotZis/semanticZoom (MIT). The public
-  snapshot excludes the internal `GOAL.md` brief and any private user documents/paths.
+* Public repository: https://github.com/ZisIsNotZis/semanticZoom (MIT, release
+  https://github.com/ZisIsNotZis/semanticZoom/releases/tag/v1.0.0, live demo
+  https://zisisnotzis.github.io/semanticZoom/). The public snapshot excludes the internal
+  `GOAL.md` brief and any private user documents/paths.
 * Source, tests, samples, docs, screenshots and release bundle scripts are committed.
 * `.gitignore` excludes `node_modules/`, `dist/`, `models/`, `release/`, test artifacts
   and logs. No model binaries or other large assets are committed; the v1.0.0 release
