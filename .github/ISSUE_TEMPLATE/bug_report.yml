@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a problem with reading, semantic zoom or the inference setup.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not attach private documents or real API tokens. Use `samples/` or a minimal sanitized reproduction."
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      placeholder: "1.0.0 or commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "OS, browser, llama-server version, backend (CPU/dGPU/remote API)"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: "Which sample file, zoom level, prefetch/concurrency settings, and what happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      placeholder: "If a block failed, open the 失败 / 跳过 panel and paste the reason and raw model output."
+    validations:
+      required: true

@@ -1,0 +1,4 @@
+2026-12-26 10:00:01 INFO  server started on 127.0.0.1:9941
+2026-12-26 10:00:02 INFO  model loaded: Qwen3.5-0.8B Q4_K_M
+2026-12-26 10:00:15 WARN  request took longer than expected (850ms)
+2026-12-26 10:00:16 ERROR failed to parse edit output: line 3 out of range

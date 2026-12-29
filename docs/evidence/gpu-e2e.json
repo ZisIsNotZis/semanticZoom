@@ -1,0 +1,89 @@
+{
+  "firstBlockMs": 1873,
+  "viewportCompleteMs": 1875,
+  "texts": {
+    "orig": "深度学习模型的性能在很大程度上取决于训练数据的质量与规模。如果数据中存在大量噪声或标注错误，模型即使拥有更多的参数，也很难学习到可靠的规律。因此，在实际工程中，数据清洗和验证往往比单纯增加模型容量更为重要。",
+    "level1": "深度学习模型性能取决于训练数据质量与规模。数据噪声或标注错误导致模型难以学习可靠规律。因此，数据清洗与验证比单纯增加模型容量更重要。",
+    "level2": "深度学习模型性能取决于训练数据质量与规模。数据噪声或标注错误导致模型难以学习可靠规律。数据清洗与验证比单纯增加模型容量更重要。",
+    "expanded": "深度学习模型的性能在很大程度上取决于训练数据的质量与规模，因为高质量的数据能够显著提升模型的收敛速度。如果数据中存在大量噪声或标注错误，模型即使拥有更多的参数，也很难学习到可靠的规律。因此，在实际工程中，数据清洗和验证往往比单纯增加模型容量更为重要。"
+  },
+  "metrics": {
+    "requests": [
+      {
+        "blockId": "b0",
+        "fromLevel": 0,
+        "toLevel": 1,
+        "latencyMs": 1440.7999999821186,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 817.3000000119209
+      },
+      {
+        "blockId": "b1",
+        "fromLevel": 0,
+        "toLevel": 1,
+        "latencyMs": 1486.0999999940395,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 818
+      },
+      {
+        "blockId": "b0",
+        "fromLevel": 1,
+        "toLevel": 2,
+        "latencyMs": 1454.7999999821186,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 2714.2000000178814
+      },
+      {
+        "blockId": "b1",
+        "fromLevel": 1,
+        "toLevel": 2,
+        "latencyMs": 1897.0999999940395,
+        "attempts": 2,
+        "ok": true,
+        "startedAt": 2714.5
+      },
+      {
+        "blockId": "b0",
+        "fromLevel": 0,
+        "toLevel": -1,
+        "latencyMs": 1847.300000011921,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 4915
+      },
+      {
+        "blockId": "b1",
+        "fromLevel": 0,
+        "toLevel": -1,
+        "latencyMs": 2002.800000011921,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 4915.5
+      }
+    ],
+    "wheelLatencies": [
+      12.599999994039536,
+      14.599999994039536,
+      12.800000011920929,
+      13.099999994039536,
+      13.599999994039536
+    ],
+    "commitLatencies": [],
+    "progress": {
+      "visibleTotal": 2,
+      "visibleDone": 2,
+      "active": 0,
+      "queued": 0,
+      "cacheHits": 0,
+      "generations": 6,
+      "failures": 0,
+      "skipped": 0,
+      "prefetchPercent": 100,
+      "prefetchDone": true
+    },
+    "kTarget": -1
+  }
+}

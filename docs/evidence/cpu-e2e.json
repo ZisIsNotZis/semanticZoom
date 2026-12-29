@@ -1,0 +1,63 @@
+{
+  "firstBlockMs": 2872,
+  "viewportCompleteMs": 3807,
+  "level2Ms": 2296,
+  "metrics": {
+    "requests": [
+      {
+        "blockId": "b0",
+        "fromLevel": 0,
+        "toLevel": 1,
+        "latencyMs": 2768,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 668
+      },
+      {
+        "blockId": "b1",
+        "fromLevel": 0,
+        "toLevel": 1,
+        "latencyMs": 921.3999999761581,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 3449.4000000059605
+      },
+      {
+        "blockId": "b0",
+        "fromLevel": 1,
+        "toLevel": 2,
+        "latencyMs": 756.1999999880791,
+        "attempts": 1,
+        "ok": true,
+        "startedAt": 4477.5
+      },
+      {
+        "blockId": "b1",
+        "fromLevel": 1,
+        "toLevel": 2,
+        "latencyMs": 1422.5,
+        "attempts": 2,
+        "ok": true,
+        "startedAt": 5244.299999982119
+      }
+    ],
+    "wheelLatencies": [
+      8.100000023841858,
+      15.299999982118607
+    ],
+    "commitLatencies": [],
+    "progress": {
+      "visibleTotal": 2,
+      "visibleDone": 2,
+      "active": 0,
+      "queued": 0,
+      "cacheHits": 0,
+      "generations": 4,
+      "failures": 0,
+      "skipped": 0,
+      "prefetchPercent": 100,
+      "prefetchDone": true
+    },
+    "kTarget": 2
+  }
+}

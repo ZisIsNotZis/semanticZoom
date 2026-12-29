@@ -1,0 +1,41 @@
+{
+  "name": "semantic-zoom",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run tests/unit",
+    "test:integration": "LLM_INTEGRATION=1 vitest run tests/integration/llm.integration.test.ts",
+    "test:e2e": "playwright test tests/e2e/mock.spec.ts",
+    "test:e2e:real": "playwright test tests/e2e/real.spec.ts",
+    "llama:all": "scripts/start-llama-all.sh"
+  },
+  "dependencies": {
+    "@vscode/markdown-it-katex": "^1.1.2",
+    "dompurify": "^3.5.2",
+    "highlight.js": "^11.13.0",
+    "katex": "^0.19.1",
+    "mammoth": "^1.13.1",
+    "markdown-it": "^15.2.1",
+    "mermaid": "^13.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/dompurify": "^3.2.0",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

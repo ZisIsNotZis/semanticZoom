@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Sample HTML</title><script>window.__evil = true;</script></head>
+<body>
+  <h1>安全渲染示例</h1>
+  <p>这个段落来自本地 HTML 文件，任何脚本都不会被执行。Scripts in imported files must never run.</p>
+  <p>包含 <code>inline code</code> 与 <a href="https://example.com">链接</a> 的段落也能正常显示。</p>
+  <ul>
+    <li>列表中的第一项可以参与语义缩放。</li>
+    <li>第二项包含 <strong>加粗</strong> 文本。</li>
+  </ul>
+  <table>
+    <thead><tr><th>列一</th><th>列二</th></tr></thead>
+    <tbody><tr><td>单元格 A</td><td>单元格 B</td></tr></tbody>
+  </table>
+  <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><rect width='120' height='40' fill='%23dbeafe'/><text x='10' y='25' font-size='14'>image</text></svg>" alt="inline image" />
+</body>
+</html>

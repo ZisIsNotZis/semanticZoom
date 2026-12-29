@@ -1,0 +1,4 @@
+name,description,score
+semanticZoom,"A viewer that changes information density of text continuously",95
+llama.cpp,"Local inference engine supporting GGUF models",88
+IndexedDB,"Browser database used for persistent version cache",90
